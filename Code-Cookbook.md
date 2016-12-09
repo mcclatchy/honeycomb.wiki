@@ -16,21 +16,30 @@
 
 ### Images
 
+* Story-width
+
+```html
+<figure class="story-img">
+    <img src="http://www.mcclatchydc.com/news/v2zydn/picture116721638/binary/placeholder1.png"/>
+    <figcaption>Caption information goes here. (Photographer Name, Publication)</figcaption>
+</figure>
+```
+
 * Container-width
 
 ```html
-<figure>
-    <img class="container-img" src="http://www.mcclatchydc.com/news/v2zydn/picture116721638/binary/placeholder1.png"/>
-    <figcaption class="container-img">Caption information goes here. (Photographer Name, Publication)</figcaption>
+<figure class="container-img">
+    <img src="http://www.mcclatchydc.com/news/v2zydn/picture116721638/binary/placeholder1.png"/>
+    <figcaption>Caption information goes here. (Photographer Name, Publication)</figcaption>
 </figure>
 ```
 
 * Full-width
 
 ```html
-<figure>
-    <img class="fluid-img" src="http://www.mcclatchydc.com/news/v2zydn/picture116721638/binary/placeholder1.png"/>
-    <figcaption class="fluid-img">Caption information goes here. (Photographer Name, Publication)</figcaption>
+<figure class="fluid-img">
+    <img src="http://www.mcclatchydc.com/news/v2zydn/picture116721638/binary/placeholder1.png"/>
+    <figcaption>Caption information goes here. (Photographer Name, Publication)</figcaption>
 </figure>
 ```
 ***
