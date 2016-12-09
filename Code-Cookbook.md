@@ -16,11 +16,22 @@
 
 ### Images
 
+* Container-width
+
+```html
+<figure>
+    <img class="container-img" src="http://www.mcclatchydc.com/news/v2zydn/picture116721638/binary/placeholder1.png"/>
+    <figcaption class="container-img">Caption information goes here. PHOTOGRAPHER NAME / Publication</figcaption>
+</figure>
+```
+
 * Full-width
 
 ```html
-<img class="full-width" src="http://www.mcclatchydc.com/news/v2zydn/picture116721638/binary/placeholder1.png" alt="MUST COMPLETE ALT TEXT HERE"/>
-<figcaption class="full-width">Caption information goes here. (Photographer name, Publication)</figcaption>
+<figure>
+    <img class="fluid-img" src="http://www.mcclatchydc.com/news/v2zydn/picture116721638/binary/placeholder1.png"/>
+    <figcaption class="fluid-img">Caption information goes here. PHOTOGRAPHER NAME / Publication</figcaption>
+</figure>
 ```
 ***
 
