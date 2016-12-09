@@ -21,7 +21,7 @@
 ```html
 <figure>
     <img class="container-img" src="http://www.mcclatchydc.com/news/v2zydn/picture116721638/binary/placeholder1.png"/>
-    <figcaption class="container-img">Caption information goes here. PHOTOGRAPHER NAME / Publication</figcaption>
+    <figcaption class="container-img">Caption information goes here. (Photographer Name, Publication)</figcaption>
 </figure>
 ```
 
@@ -30,7 +30,7 @@
 ```html
 <figure>
     <img class="fluid-img" src="http://www.mcclatchydc.com/news/v2zydn/picture116721638/binary/placeholder1.png"/>
-    <figcaption class="fluid-img">Caption information goes here. PHOTOGRAPHER NAME / Publication</figcaption>
+    <figcaption class="fluid-img">Caption information goes here. (Photographer Name, Publication)</figcaption>
 </figure>
 ```
 ***
