@@ -20,4 +20,5 @@
 
 ```html
 <img class="full-width" src="http://www.mcclatchydc.com/news/v2zydn/picture116721638/binary/placeholder1.png" alt="MUST COMPLETE ALT TEXT HERE"/>
+<figcaption class="full-width">Caption information goes here. (Photographer name, Publication)</figcaption>
 ```
