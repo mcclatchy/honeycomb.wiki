@@ -6,11 +6,7 @@
 
 ### Who uses this?
 
-## Using Base Design
-
-1. Setting up your computer
-2. Cloning the template
-3. Transferring to Newsgate 
+## Setup
 
 Also see the [cookbook](https://github.com/mcclatchy/special-project-template/wiki/Base-Design#user-content-code-cookbook) for code blocks that build on Base Design.
 
