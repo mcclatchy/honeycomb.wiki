@@ -36,9 +36,11 @@
 ***
 
 ### Facebook comments
+
+Facebook comments only load in published story pages on the server (not local files).
 ```html
 <div class="comments">
     <h1 id="comments-heading" class="heading">Comments</h1>
-    <div class="fb-comments" data-href="http://www.mcclatchydc.com/news/nation-world/world/article117747598.html" data-numposts="10" data-width="100%" data-colorscheme="light"></div>
+    <div class="fb-comments" data-href="http://LINK TO YOUR STORY PAGE GOES HERE.html" data-numposts="10" data-width="100%" data-colorscheme="light"></div>
 </div>
 ```
