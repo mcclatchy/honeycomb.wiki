@@ -12,7 +12,7 @@
 2. Cloning the template
 3. Transferring to Newsgate 
 
-Also see the [cookbook](https://github.com/mcclatchy/special-project-template/wiki/Base-design-overview#user-content-code-cookbook) for code blocks that build on Base Design.
+Also see the [cookbook](https://github.com/mcclatchy/special-project-template/wiki/Base-Design#user-content-code-cookbook) for code blocks that build on Base Design.
 
 ## Code Cookbook
 
