@@ -14,7 +14,7 @@ Id tenderloin mollit cillum ham hock pork belly ullamco flank veniam. Picanha me
 Make sure you have a [GitHub](https://github.com/) account and [Git](https://git-scm.com/downloads) installed on your computer.
 
 1. Create an account or sign into GitHub and fork the [base-design](https://github.com/mcclatchy/special-project-template/tree/master/base-design) repository to your account
-2. Click *clone or download* and copy the URL
+2. Click `clone or download` and copy the URL
 3. Open your terminal and navigate to the directory that your project will live in.
 4. Clone the forked repository by pasting `git clone [YOUR REPO URL]` into your terminal.
 
@@ -24,14 +24,15 @@ Make sure you have a [GitHub](https://github.com/) account and [Git](https://git
 - Add custom html after `<!-- custom body code -->`
 
 ####Existing dependencies
-- `css/base.css` and `js/base.js` contain all of your base styles and scripts. Changes to these files are not recommended. 
+- `css/base.css` and `scripts/base.js` contain all of your base styles and scripts. Changes to these files are not recommended. 
 - `css/custom.css` is where new styles should be added to build upon or overwrite those established in `base.css`.
-- `js/custom.js` is where new scripts should be added.
-- (Note: `sass/base.scss` and `sass/custom.scss` are available and ready to compile into their `.css` counterparts if you prefer [writing with Sass](http://sass-lang.com/install). 
+- `scripts/custom.js` is where new scripts should be added.
+- Note: `sass/base.scss` and `sass/custom.scss` are available and ready to compile into their `.css` counterparts if you prefer [writing with Sass](http://sass-lang.com/install). 
 
 ## Transferring to Newsgate
-1. Step one
-2. Step two
+1. Upload your `css`, `sass` and `scripts` directories to your server.
+2. Update your `custom dependencies` in `index.html` with their new URLs.
+3. Paste your `custom body code` (excluding body copy) from `index.html` into Newsgate's `mm_link` sections and include their `mm_embed` counterparts within the story copy.
 
 ## Changelog
 No changes... yet.
