@@ -13,7 +13,7 @@ Id tenderloin mollit cillum ham hock pork belly ullamco flank veniam. Picanha me
 
 Make sure you have a [GitHub](https://github.com/) account and [Git](https://git-scm.com/downloads) installed on your computer.
 
-1. Create an account or sign into GitHub and fork the [base-design](https://github.com/mcclatchy/special-project-template/tree/master/base-design) repository to your account
+1. Fork the [base-design](https://github.com/mcclatchy/special-project-template/tree/master/base-design) repository to your account
 2. Click `clone or download` and copy the URL
 3. Open your terminal and navigate to the directory that your project will live in.
 4. Clone the forked repository by pasting `git clone [YOUR REPO URL]` into your terminal.
