@@ -30,7 +30,7 @@ Make sure you have a [GitHub](https://github.com/) account and [Git](https://git
 - Note: `sass/base.scss` and `sass/custom.scss` are available and ready to compile into their .css counterparts if you prefer [writing with Sass](http://sass-lang.com/install). 
 
 ## Transferring to Newsgate
-1. Upload your `css`, `sass` and `scripts` directories to your server.
+1. Upload your `img`, `css` and `scripts` directories to your server.
 2. Update your `custom dependencies` in `index.html` with their new URLs.
 3. Paste your `custom body code` (excluding body copy) from `index.html` into Newsgate's `mm_link` sections. Include their `mm_embed` counterparts within the story copy.
 
