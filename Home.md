@@ -28,7 +28,7 @@ Make sure you have a [GitHub](https://github.com/) account and [Git](https://git
   - `<!-- custom head -->` is where you may add style and miscellaneous dependencies.
   - `<!-- custom body -->` is where you may add HTML and usually includes:
       1. `<!-- content header -->` for hero images/videos, title text and other top hierarchy elements.
-      2. `<!-- content body -->` for story text, art and other elements weaved throughout the story.
+      2. `<!-- content well -->` for story text, art and other elements weaved throughout the story.
       3. `<!-- content footer -->` for breakout sections, suggested stories, comments and other bottom hierarchy elements.
   - `<!-- custom scripts -->` is where you may add JS or other script dependencies.
 
