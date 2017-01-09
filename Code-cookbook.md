@@ -78,6 +78,19 @@ Facebook comments only load in published story pages on the server (not local fi
 </div>
 <!-- /end correction note -->
 ```
+***
+
+### Note
+
+```html
+<!-- note -->
+<div class="hc-note-wrapper">
+    <p class="hc-note">This is a note. Short loin excepteur venison t-bone salami. Burgdoggen minim enim eiusmod mollit. Adipisicing ex ham cow beef ribs tail porchetta et turkey shank. Picanha rump laborum cupim minim sed beef turkey prosciutto dolor tongue commodo.</p>
+
+    <p class="hc-note">Boudinsed minim ut, rump pork loin bacon ball tip et tail nostrud. Pig doner chuck culpa incididunt. Boudin duis aliquip, non irure dolore mollit kevin leberkas rump culpa ribeye pancetta fatback.</p>
+</div>
+<!-- /end note -->
+```
 
 ***
 
