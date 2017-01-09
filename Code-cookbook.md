@@ -69,6 +69,18 @@ Facebook comments only load in published story pages on the server (not local fi
     <div class="fb-comments" data-href="http://LINK TO YOUR STORY PAGE GOES HERE.html" data-numposts="10" data-width="100%" data-colorscheme="light"></div>
 </div>
 ```
+***
+
+### Correction note
+
+Facebook comments only load in published story pages on the server (not local files).
+```html
+<!-- correction note -->
+<div class="hc-note-wrapper">
+    <p class="hc-note"><strong>Correction:</strong> Opps, we made a mistake and here's what it is. Needs to give enough context to not confuse the reader since they're just beginning the story.</p>
+</div>
+<!-- /end correction note -->
+```
 
 ***
 
