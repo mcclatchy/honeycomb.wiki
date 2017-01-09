@@ -8,6 +8,7 @@
 - Videos
 - About section
 - Correction
+- Nav
 
 ***
 
@@ -65,4 +66,62 @@ Facebook comments only load in published story pages on the server (not local fi
     <h1 id="comments-heading" class="heading">Comments</h1>
     <div class="fb-comments" data-href="http://LINK TO YOUR STORY PAGE GOES HERE.html" data-numposts="10" data-width="100%" data-colorscheme="light"></div>
 </div>
+```
+
+***
+
+### Nav
+```html
+<!-- nav -->
+<nav id="hc-nav-header" class="hc-primary-background">
+
+    <!-- nav wrapper -->
+    <div class="hc-nav-wrapper">
+        <div id="hc-nav-head">Name of project goes here</div>
+
+        <!-- desktop nav list -->
+        <ul id="hc-nav-desk">
+            <li>
+                <a class="hc-nav-active" href="FILL THIS IN">Part one head</a>
+            </li>
+            <li>
+                <a href="FILL THIS IN">Part two head</a>
+            </li>
+            <li>
+                <a href="FILL THIS IN">Part three head</a>
+            </li>
+            <li>
+                <a href="FILL THIS IN">Part four head</a>
+            </li>
+        </ul>
+        <!-- /end desktop nav list -->
+
+        <div id="hc-hamburger">&#9776;</div>
+
+        <!-- mobile nav list -->
+        <div id="hc-nav-mob" class="hc-primary-background">
+            <div id="hc-nav-close">✕</div>
+            <ul>
+                <li>
+                    <a class="hc-nav-active" href="FILL THIS IN">Part one head</a>
+                </li>
+                <li>
+                    <a href="FILL THIS IN">Part two head</a>
+                </li>
+                <li>
+                    <a href="FILL THIS IN">Part three head</a>
+                </li>
+                <li>
+                    <a href="FILL THIS IN">Part four head</a>
+                </li>
+            </ul>
+        </div>
+        <!-- /end mobile nav list -->
+
+        <div class="hc-shadow"></div>
+    </div>
+    <!-- /end nav wrapper -->
+
+</nav>
+<!-- /end nav -->
 ```
