@@ -1,5 +1,3 @@
-## Code Cookbook
-
 - Loader
 - Images
 - Graphics
@@ -73,7 +71,6 @@ Facebook comments only load in published story pages on the server (not local fi
 
 ### Correction note
 
-Facebook comments only load in published story pages on the server (not local files).
 ```html
 <!-- correction note -->
 <div class="hc-note-wrapper">
