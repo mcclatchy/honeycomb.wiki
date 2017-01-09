@@ -15,16 +15,18 @@
 ### Loader
 
 ```html
-<div class="loader-wrapper">
-    <div class="loader">
-        <div class="loader-logo"></div>
-        <div class="spinner">
-            <div class="bounce1"></div>
-            <div class="bounce2"></div>
-            <div class="bounce3"></div>
+<!-- loader -->
+<div class="hc-loader-wrapper hc-primary-background">
+    <div class="hc-loader">
+        <div class="hc-loader-logo"></div>
+        <div class="hc-spinner">
+            <div class="hc-bounce1"></div>
+            <div class="hc-bounce2"></div>
+            <div class="hc-bounce3"></div>
         </div>
     </div>
 </div>
+<!-- end loader -->
 ```
 ***
 
