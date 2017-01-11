@@ -11,12 +11,9 @@ Honeycomb is for McClatchy front-end developers who want to give projects a spec
 
 ## Setup
 
-Make sure you have a [GitHub](https://github.com/) account and [Git](https://git-scm.com/downloads) installed on your computer.
-
-1. Fork the Honeycomb repository to your GitHub account.
-2. Click `clone or download` and download the zip.
-3. Unzip the Honeycomb folder and place it in your local project folder.
-4. Open a new terminal window and change directories to your project folder that contains Honeycomb.
+1. Go to the [Honeycomb repo] (https://github.com/mcclatchy/honeycomb) and click and download the zip.
+3. Unzip `honeycomb-master` and place its contents in your local project folder, deleting `honeycomb-master` once it's empty.
+4. Open a new terminal window and change directories to your project folder with the Honeycomb files.
 5. Enter `php -S localhost:8000`.
 6. Go to the `localhost:8000` web address in your browser to see your new project and begin customizing project files.
 7. For Sass (optional): Change directories to `/honeycomb/static` in a new terminal window, enter `sass --watch sass:css` to begin watching your files.
