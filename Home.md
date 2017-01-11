@@ -14,12 +14,12 @@ Honeycomb is for McClatchy front-end developers who want to give projects a spec
 Make sure you have a [GitHub](https://github.com/) account and [Git](https://git-scm.com/downloads) installed on your computer.
 
 1. Fork the Honeycomb repository to your GitHub account.
-2. Click `clone or download` and copy the URL from your forked repository.
-3. Open your terminal and navigate to the directory that your project will live in.
-4. Clone the forked repository by pasting `git clone YOUR REPO URL` into your terminal.
-5. Navigate into your local Honeycomb directory and enter `php -S localhost:8000`.
+2. Click `clone or download` and download the zip.
+3. Unzip the Honeycomb folder and place it in your local project folder.
+4. Open a new terminal window and change directories to your project folder that contains Honeycomb.
+5. Enter `php -S localhost:8000`.
 6. Go to the `localhost:8000` web address in your browser to see your new project and begin customizing project files.
-7. For Sass (optional): Go to `/honeycomb/static` in a new terminal window, enter `sass --watch sass:css` to begin watching your files.
+7. For Sass (optional): Change directories to `/honeycomb/static` in a new terminal window, enter `sass --watch sass:css` to begin watching your files.
 
 ## Navigating Honeycomb files
 `index.php` is a local version of a basic McClatchy page framework (i.e. the market's header/footer, styles, etc.). The contents of this file create a local developing environment for you but shouldn't be edited or included in Newsgate.
