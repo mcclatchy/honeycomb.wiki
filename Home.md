@@ -11,7 +11,7 @@ Honeycomb is for McClatchy front-end developers who want to give projects a spec
 
 ## Setup
 
-1. Go to the [Honeycomb repo] (https://github.com/mcclatchy/honeycomb) and click and download the zip.
+1. Go to the [Honeycomb repo] (https://github.com/mcclatchy/honeycomb) and download the zip.
 3. Unzip `honeycomb-master` and place its contents in your local project folder, deleting `honeycomb-master` once it's empty.
 4. Open a new terminal window and change directories to your project folder with the Honeycomb files.
 5. Enter `php -S localhost:8000`.
