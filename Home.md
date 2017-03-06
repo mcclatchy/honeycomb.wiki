@@ -1,10 +1,10 @@
 # Honeycomb
 
 #### What is it?
-This is a base design for McClatchy's Special Projects Template (sometimes referred to as the Escenic Sinclair template). Honeycomb is for local development that can easily be moved over to Newsgate for testing and publishing. 
+This is a base design for McClatchy's Special Projects Template (sometimes referred to as the Escenic Sinclair template). Honeycomb is for local development that can easily be moved over to Content Studio for testing and publishing. 
 
 #### Why use it?
-Honeycomb standardizes and streamlines the process of creating special project designs within Newsgate/Escenic by providing HTML, styles and scripts to give news developers a running start at customization.
+Honeycomb standardizes and streamlines the process of creating special project designs within Content Studio by providing HTML, styles and scripts to give news developers a running start at customization.
 
 #### Who is it for?
 Honeycomb is for McClatchy front-end developers who want to give projects a special treatment beyond the standard article page.
@@ -37,11 +37,6 @@ Honeycomb is for McClatchy front-end developers who want to give projects a spec
 ####Sass
    -`sass/custom.scss` is available and ready to compile into its .css counterpart if you prefer [writing with Sass](http://sass-lang.com/install). 
    - `sass/_variables.scss`, `sass/_extendables.scss` and `sass/_site-colors.scss` are [partials] (http://sass-lang.com/guide/#partials).
-
-## Transferring to Newsgate
-1. Upload your `img`, `css` and `scripts` directories to your server.
-2. Update your dependencies and image links in `custom.php` with their new URLs.
-3. Paste your `custom body` code (excluding body copy) from `custom.php` into Newsgate's `mm_link` sections. Include their `mm_embed` counterparts within the story copy.
 
 ## Changelog
 No changes... yet.
